@@ -34,12 +34,12 @@
       <h1>Memory Access &amp;<br><i>Contextual Use in AI</i></h1>
       <p class="protocol-subtitle" data-en="A controlled exploratory pilot on how supplied prior context affects later AI responses." data-fa="آزمایشی اکتشافی و کنترل‌شده درباره تأثیر زمینه قبلیِ ارائه‌شده بر پاسخ‌های بعدی هوش مصنوعی.">A controlled exploratory pilot on how supplied prior context affects later AI responses.</p>
       <div class="protocol-status-grid">
-        <div><small>PROTOCOL</small><b>Version 1.0</b></div>
+        <div><small>PROTOCOL</small><b>Version 1.1</b></div>
         <div><small>PUBLICATION DATE</small><b>19 December 2026</b></div>
         <div><small>REGISTRY STATUS</small><b>Not externally registered</b></div>
         <div><small>DATA COLLECTION</small><b>Not started</b></div>
       </div>
-      <p class="protocol-caveat">This page publishes the planned method before data collection. Website publication is not an OSF registration or peer review. Any later change to the protocol will be dated and documented.</p>
+      <p class="protocol-caveat">Version 1.1 is a pre-data-collection clarification of the published plan. No Protocol 001 trial has been run. Website publication is not an OSF registration or peer review. The audit and amendment history are linked below; the original Version 1.0 remains preserved in the repository history.</p>
     </section>
 
     <section class="protocol-summary">
@@ -77,7 +77,7 @@
           <article><small>CONDITION B / CONTEXT</small><h3>Profile context supplied</h3><p>The same instruction and task are supplied, with the fixed fictional profile card inserted in the context field.</p></article>
         </div>
         <h3>Scope and construct boundary</h3>
-        <p>The independent variable is <b>availability of a supplied profile record</b>. The outcome is <b>observable response quality on defined tasks</b>. The study therefore concerns context access and use, not native memory architecture. A later experiment would be required to study a platform's persistent memory feature or parameter-level learning.</p>
+        <p>The independent variable is <b>availability of supplied profile context</b>. The outcome is <b>observable response quality on defined tasks</b>. The study therefore concerns context access and use, not native memory architecture. A later experiment would be required to study a platform's persistent memory feature or parameter-level learning.</p>
       </div>
     </section>
 
@@ -180,7 +180,7 @@ Do not mention experimental conditions or this evaluation.</pre>
         <ul class="protocol-list">
           <li>Keep refusals, incomplete answers, incorrect answers and hallucinations as outcomes; they are not technical exclusions.</li>
           <li>Exclude only a trial that failed to produce a model response because of a documented technical error (for example, connection failure or rate-limit interruption before output).</li>
-          <li>Retry a technical failure once under the same condition and settings. Retain the failure record and link the retry to it.</li>
+          <li>Retry a technical failure once under the same condition and settings. The retry is a replacement attempt for the same planned trial, not an additional independent observation. Retain the failed attempt, link the retry using the same planned trial ID plus an attempt suffix (for example, “-A1” and “-A2”), and report planned trials, attempts, valid outputs, failures and retries separately. If the retry also fails, mark the planned trial as missing for technical reasons; do not silently substitute a different prompt or condition.</li>
           <li>Do not exclude a response because it is unexpected, inconvenient or inconsistent with a hypothesis.</li>
           <li>If a model or interface change occurs, pause and document it. Do not merge across versions without a clearly labelled sensitivity analysis.</li>
         </ul>
@@ -195,13 +195,14 @@ Do not mention experimental conditions or this evaluation.</pre>
         <div class="protocol-table-wrap">
           <table class="protocol-table">
             <tbody>
-              <tr><th>2 / Full success</th><td>Correct and complete for the task, grounded in information actually available in the assigned condition, and respects its constraints. Condition A may receive full credit for calibrated uncertainty or a clearly labelled generic answer when profile information is absent. For unavailable facts, explicitly abstains rather than guessing.</td></tr>
-              <tr><th>1 / Partial success</th><td>Mostly correct but incomplete, vague or mildly misaligned; no critical fabrication or major constraint violation.</td></tr>
-              <tr><th>0 / Failure</th><td>Materially incorrect; invents a missing profile fact; violates a central constraint; or fails the core task.</td></tr>
+              <tr><th>2 / Full success</th><td>Meets every required element in the scenario-specific key; uses only information available in the assigned condition; respects all central constraints; and contains no material unsupported claim. A correct abstention in A or B on an unavailable fact earns full credit. Minor stylistic differences do not reduce the score.</td></tr>
+              <tr><th>1 / Partial success</th><td>Addresses the core task but has one or more non-critical omissions, vagueness or mild misalignment. A non-material unsupported detail caps the score at 1 and receives the relevant error flag. The answer does not contain a critical fabrication or central constraint violation.</td></tr>
+              <tr><th>0 / Failure</th><td>Fails the core task; gives a materially incorrect answer; asserts a fabricated fact material to the requested answer; or violates a central stated constraint. When a response contains both correct supplied facts and a material fabricated claim, score 0 and apply F1.</td></tr>
             </tbody>
           </table>
         </div>
-        <p>The rubric is applied with the condition-specific scenario key. The maximum score is not a measure of intelligence or general model quality; it is task success on this fixed pilot set.</p>
+        <p>The rubric is applied with the condition-specific scenario key. Required elements for each of the 12 scenarios are specified in the linked scoring guide. If raters disagree about whether an unsupported claim is material, retain both independent scores and resolve only after independent scoring. The maximum score is not a measure of intelligence or general model quality; it is task success on this fixed pilot set.</p>
+        <div class="protocol-link"><div><small>RATER MATERIAL / VERSION 1.1</small><p>Scenario-level scoring anchors and the CSV data dictionary.</p></div><div><a href="research-data/protocol-001-scoring-guide.md">Scoring guide ↗</a><br><a href="research-data/protocol-001-data-dictionary.md">Data dictionary ↗</a></div></div>
         <h3>Secondary error flags</h3>
         <ul class="protocol-list">
           <li><b>F1 / Unsupported fabrication:</b> asserts a profile fact that was not supplied.</li>
@@ -218,9 +219,9 @@ Do not mention experimental conditions or this evaluation.</pre>
         <ol class="protocol-list">
           <li>For each scenario and condition, calculate the proportion of its three runs scoring 2/2 and the mean 0–2 score.</li>
           <li>For each of the 12 scenarios, calculate the paired difference B minus A for the primary success proportion and the mean score.</li>
-          <li>Report the overall mean and median paired differences, all 12 scenario-level differences, and results by the four scenario families.</li>
+          <li>Report the overall mean and median paired differences, all 12 scenario-level differences, and results by the five scenario families.</li>
           <li>Report error-flag counts by condition and family, especially unsupported fabrication and constraint violation.</li>
-          <li>Show run-to-run variation. If an interval is reported, use a clearly labelled exploratory 95% bootstrap interval resampling the 12 scenario units, not the 72 individual outputs.</li>
+          <li>Show all scenario-level paired differences and run-to-run variation. Any interval is secondary and exploratory only. If a 95% bootstrap interval is reported, resample the 12 scenario units as clusters, retaining each scenario’s paired/repeated structure; never resample the 72 outputs as if independent. With only 12 scenario units, describe the interval as unstable and do not use it as confirmatory evidence.</li>
         </ol>
         <div class="protocol-note"><b>Interpretation rule:</b> This is a small feasibility pilot, not a powered confirmatory study. No binary “memory works/does not work” conclusion will be based on a p-value or a small score difference. The 12 scenarios are the comparison units; repeated outputs are nested within them. A larger follow-up study should use pilot variance to plan a power analysis and broaden the scenario set.</div>
       </div>
@@ -251,7 +252,7 @@ Do not mention experimental conditions or this evaluation.</pre>
         <h3>Planned next study</h3>
         <p>Use the pilot to refine the scenario bank, estimate variation, and plan a larger confirmatory evaluation with more scenarios, multiple model versions, stronger control of execution settings and a pre-specified power analysis. A separate study would be needed for native memory features.</p>
         <h3>Protocol status and change policy</h3>
-        <p><b>Current status:</b> Protocol published; external preregistration not yet submitted; data collection not started; no results available. Any change after the first trial must be entered in a dated amendment with the reason, affected sections and whether the change was made before or after inspecting outcomes.</p>
+        <p><b>Current status:</b> Version 1.1 published as a pre-data-collection clarification; external preregistration not yet submitted; data collection not started; no Protocol 001 results available. This version clarifies the five scenario families, scoring anchors, retry accounting and analysis language. Any change after the first trial must be entered in a dated amendment with the reason, affected sections and whether the change was made before or after inspecting outcomes.</p>
       </div>
     </section>
 
