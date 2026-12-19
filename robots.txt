@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mindroya-open-ended-loop-lab.github.io/Mindroya/sitemap.xml
