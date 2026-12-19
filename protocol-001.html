@@ -175,7 +175,7 @@ Do not mention experimental conditions or this evaluation.</pre>
           <li>Log all technical failures, retries, version changes and deviations. Preserve both the original failed record and any retry.</li>
         </ol>
         <h3>Randomization and order</h3>
-        <p>Use three replicate blocks. Each block contains one A and one B trial for every scenario. Within each pair, randomize A/B order; randomize the order of the 12 pairs. Store the planned and actual order in the trial log. This reduces simple order effects but cannot remove all platform drift.</p>
+        <p>Use three replicate blocks. Each block contains one A and one B trial for every scenario. The companion CSV freezes a pseudo-randomized planned order generated with deterministic seed 20261219 and a 32-bit linear-congruential generator (multiplier 1664525; increment 1013904223). Within each scenario pair, A/B order is randomized; the 12 pairs are also shuffled within each block. Follow the listed planned_order unless a documented operational reason prevents it, and record actual order. This reduces simple order effects but cannot remove all platform drift.</p>
         <h3>Failure and exclusion rules</h3>
         <ul class="protocol-list">
           <li>Keep refusals, incomplete answers, incorrect answers and hallucinations as outcomes; they are not technical exclusions.</li>
