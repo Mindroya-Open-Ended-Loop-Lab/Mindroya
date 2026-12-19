@@ -161,3 +161,45 @@
     text-align: right;
   }
 }
+
+
+/* Use a dedicated Persian webfont to ensure proper shaping across devices */
+.bilingual-ready .bilingual-fa,
+.bilingual-ready .bilingual-fa *,
+.bilingual-ready nav .bilingual-fa,
+.bilingual-ready .cta .bilingual-fa {
+  font-family: "Vazirmatn", Tahoma, sans-serif !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0 !important;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-transform: none;
+}
+.bilingual-ready .bilingual-fa {
+  direction: rtl;
+  unicode-bidi: isolate;
+  text-align: right;
+  line-height: 2;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.bilingual-ready h1 .bilingual-fa {
+  font-size: clamp(20px, .32em, 32px);
+  line-height: 2;
+  font-weight: 500;
+}
+.bilingual-ready h2 .bilingual-fa {
+  font-size: .5em;
+  line-height: 2;
+  font-weight: 400;
+}
+.bilingual-ready nav .bilingual-fa {
+  font-size: 11px;
+  line-height: 1.8;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .bilingual-ready .bilingual-fa { line-height: 2.05; }
+  .bilingual-ready nav .bilingual-fa { font-size: 12px; }
+}
