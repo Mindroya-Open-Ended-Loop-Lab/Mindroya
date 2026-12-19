@@ -14,20 +14,21 @@
 <style>
 .pilot-table-wrap{width:100%;overflow-x:auto;margin:22px 0 34px}
 .pilot-table{width:100%;min-width:760px;border-collapse:collapse;font-size:12px}
-.pilot-table th,.pilot-table td{padding:14px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.8}
+.pilot-table th,.pilot-table td{padding:14px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.95;letter-spacing:normal;word-spacing:normal;font-kerning:normal;overflow-wrap:break-word}
 .pilot-table th{color:var(--lime);font:10px "DM Mono",monospace;letter-spacing:.6px}
 .pilot-table td{color:var(--muted);white-space:normal}
 .pilot-table td:first-child{color:var(--paper);font-weight:600;width:48px}
 .pilot-table td:nth-child(2){min-width:210px;color:var(--paper)}
 .pilot-table td:nth-child(n+3){min-width:260px}
-.pilot-callout{margin:22px 0;padding:18px 20px;border-left:2px solid var(--lime);background:#ffffff08;color:var(--muted);font-size:13px;line-height:1.9}
-.pilot-card{padding:22px 25px;border:1px solid var(--line);background:var(--panel);margin:20px 0}
-.pilot-card li{color:var(--muted);font-size:13px;line-height:1.9;margin-bottom:5px}
+.protocol-callout{letter-spacing:normal;word-spacing:normal;font-family:"DM Sans",Arial,sans-serif}.protocol-callout h2{letter-spacing:-.5px;overflow-wrap:break-word}
+.pilot-callout{margin:22px 0;padding:18px 20px;border-left:2px solid var(--lime);background:#ffffff08;color:var(--muted);font:13px/1.95 "DM Sans",Arial,sans-serif;letter-spacing:normal;word-spacing:normal;overflow-wrap:break-word}
+.pilot-card{padding:22px 25px;border:1px solid var(--line);background:var(--panel);margin:20px 0;min-width:0;font-family:"DM Sans",Arial,sans-serif;letter-spacing:normal;word-spacing:normal;overflow-wrap:break-word}
+.pilot-card p,.pilot-card li{color:var(--muted);font-size:14px;line-height:2;margin-bottom:7px;letter-spacing:normal;word-spacing:normal;font-kerning:normal}
 .pilot-section{display:grid;grid-template-columns:.65fr 1.35fr;gap:35px;padding:76px 10%;border-bottom:1px solid var(--line)}
-.pilot-section h2{font-size:clamp(34px,4vw,54px);line-height:1.15;font-weight:500;margin:0 0 24px}
-.pilot-section p,.pilot-section li{color:var(--muted);font-size:14px;line-height:1.9}
+.pilot-section h2{font-size:clamp(34px,4vw,54px);line-height:1.2;font-weight:500;letter-spacing:-1px;margin:0 0 24px}
+.pilot-section p,.pilot-section li{color:var(--muted);font:14px/2 "DM Sans",Arial,sans-serif;letter-spacing:normal;word-spacing:normal;font-kerning:normal;overflow-wrap:break-word}
 .pilot-section h3{font-size:19px;font-weight:500;margin:30px 0 10px}
-.pilot-byline{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.9}.pilot-byline strong{color:var(--paper);font-weight:600}.pilot-byline .fa-name{font-family:"Vazirmatn",sans-serif;direction:rtl;unicode-bidi:isolate;display:inline-block;margin-left:5px}
+.pilot-byline{display:inline-block;margin:22px 0 4px;padding:12px 16px;border:1px solid var(--line);border-left:2px solid var(--lime);background:#ffffff08;color:var(--paper);font:14px/1.9 "DM Sans",Arial,sans-serif;letter-spacing:normal;word-spacing:normal}.pilot-byline strong{color:var(--lime);font-weight:600}.pilot-byline .fa-name{font-family:"Vazirmatn",Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate;display:inline-block;margin-left:5px;letter-spacing:0}
 .pilot-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line)}
 .pilot-status div{display:flex;flex-direction:column;gap:5px}
 .pilot-status small{color:var(--lime);font:9px "DM Mono",monospace}
