@@ -71,3 +71,93 @@
     text-align: left;
   }
 }
+
+
+/* Persian typography refinement */
+.bilingual-ready .bilingual-fa {
+  font-family: Tahoma, "Segoe UI", system-ui, Arial, sans-serif;
+  font-size: .78em;
+  font-weight: 400;
+  line-height: 1.95;
+  letter-spacing: 0 !important;
+  word-spacing: normal;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+  overflow-wrap: break-word;
+}
+.bilingual-ready .bilingual-fa,
+.bilingual-ready .bilingual-fa * {
+  letter-spacing: 0 !important;
+}
+.bilingual-ready .bilingual-fa i,
+.bilingual-ready .bilingual-fa em {
+  font-family: inherit !important;
+  font-style: normal;
+  font-weight: inherit;
+}
+.bilingual-ready h1 .bilingual-fa {
+  font-size: clamp(19px, .31em, 31px);
+  line-height: 1.9;
+  font-weight: 500;
+  margin-top: .65em;
+  color: var(--paper);
+  opacity: .82;
+}
+.bilingual-ready h2 .bilingual-fa {
+  font-size: .48em;
+  line-height: 1.9;
+  font-weight: 400;
+  margin-top: .5em;
+  opacity: .86;
+}
+.bilingual-ready h3 .bilingual-fa {
+  font-size: .82em;
+  line-height: 1.8;
+  font-weight: 400;
+  color: #60675d;
+}
+.bilingual-ready nav .bilingual-fa {
+  font-family: Tahoma, "Segoe UI", system-ui, Arial, sans-serif;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: .18em;
+  text-align: center;
+  white-space: nowrap;
+}
+.bilingual-ready .cta .bilingual-fa {
+  font-size: .88em;
+  line-height: 1.7;
+  font-weight: 500;
+  margin-top: .22em;
+}
+.bilingual-ready .cards .bilingual-fa {
+  font-size: .88em;
+  line-height: 1.9;
+}
+.bilingual-ready .note .bilingual-fa {
+  font-size: .9em;
+  line-height: 1.9;
+}
+.bilingual-ready .end .bilingual-fa {
+  color: var(--bg);
+  opacity: .86;
+}
+@media (max-width: 760px) {
+  .bilingual-ready .bilingual-fa {
+    font-size: .82em;
+    line-height: 2;
+  }
+  .bilingual-ready h1 .bilingual-fa {
+    font-size: clamp(19px, 5vw, 27px);
+  }
+  .bilingual-ready h2 .bilingual-fa {
+    font-size: .52em;
+  }
+  .bilingual-ready nav .bilingual-fa {
+    font-size: 12px;
+    text-align: right;
+  }
+}
