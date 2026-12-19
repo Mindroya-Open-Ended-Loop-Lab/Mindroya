@@ -815,3 +815,87 @@
     grid-template-columns: 42px 1fr;
   }
 }
+
+
+/* Protocol 001: full research-methods document */
+.protocol-page { width:100%; overflow:hidden; }
+.protocol-hero { padding:92px 10% 46px; border-bottom:1px solid var(--line); }
+.protocol-hero > .lime { margin-top:30px; font:10px "DM Mono",monospace; letter-spacing:1.5px; }
+.protocol-hero h1 { max-width:1000px; margin:18px 0 24px; font-size:clamp(58px,7.4vw,100px); line-height:1.02; letter-spacing:-4.5px; font-weight:500; }
+.protocol-hero h1 i { color:var(--lime); font-family:Georgia,serif; font-weight:400; }
+.protocol-subtitle { max-width:760px; color:var(--muted); font-size:19px; line-height:1.8; }
+.protocol-status-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:48px; padding-top:20px; border-top:1px solid var(--line); }
+.protocol-status-grid div { display:flex; flex-direction:column; gap:5px; }
+.protocol-status-grid small,.protocol-callout small,.profile-card > p:first-child,.scenario-list article > small,.protocol-condition-grid small { font:9px "DM Mono",monospace; letter-spacing:1.1px; color:var(--lime); }
+.protocol-status-grid b { font-size:13px; font-weight:500; }
+.protocol-caveat,.protocol-note { padding:14px 17px; border-left:2px solid var(--lime); background:#ffffff08; color:var(--muted); font-size:12px; line-height:1.8; }
+.protocol-caveat { margin-top:24px; }
+.protocol-summary { padding:54px 10%; background:var(--panel); }
+.protocol-callout { max-width:980px; }
+.protocol-callout h2 { margin:14px 0 0; font-size:clamp(26px,3.5vw,43px); line-height:1.35; font-weight:400; }
+.protocol-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:38px; padding-top:23px; border-top:1px solid var(--line); }
+.protocol-facts div { display:flex; flex-direction:column; gap:4px; }
+.protocol-facts b { color:var(--lime); font:36px Georgia,serif; }
+.protocol-facts span { color:var(--muted); font-size:12px; }
+.protocol-summary > .protocol-note { margin-top:24px; }
+.protocol-section { display:grid; grid-template-columns:.65fr 1.35fr; gap:35px; padding:82px 10%; border-bottom:1px solid var(--line); }
+.protocol-content { min-width:0; }
+.protocol-content h2 { margin:0 0 26px; font-size:clamp(38px,4.6vw,62px); line-height:1.13; font-weight:500; letter-spacing:-2px; }
+.protocol-content h2 i { color:var(--lime); font-family:Georgia,serif; font-weight:400; }
+.protocol-content h3 { margin:34px 0 10px; font-size:19px; font-weight:500; }
+.protocol-content p,.protocol-content li { color:var(--muted); font-size:14px; line-height:1.9; }
+.protocol-list { padding-left:22px; }
+.protocol-list li { margin:0 0 12px; padding-left:5px; }
+.protocol-list b,.protocol-content p b { color:var(--paper); }
+.protocol-condition-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:25px 0; }
+.protocol-condition-grid article { padding:20px; border:1px solid var(--line); background:var(--panel); }
+.protocol-condition-grid h3 { margin:12px 0 6px; }
+.protocol-condition-grid p { margin:0; font-size:13px; }
+.protocol-table-wrap { width:100%; overflow-x:auto; }
+.protocol-table { width:100%; border-collapse:collapse; font-size:13px; }
+.protocol-table th,.protocol-table td { padding:14px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+.protocol-table th { width:30%; color:var(--paper); font-weight:500; }
+.protocol-table td { color:var(--muted); line-height:1.8; }
+.protocol-materials { background:#1b211f; }
+.profile-card { margin:20px 0 30px; padding:22px 25px; border:1px solid var(--line); background:var(--panel); }
+.profile-card > p:first-child { margin-top:0; }
+.profile-card li { margin-bottom:5px; }
+.protocol-prompt { display:block; overflow-x:auto; white-space:pre-wrap; padding:20px; border:1px solid var(--line); background:#101413; color:#d9decf; font:12px/1.8 "DM Mono",monospace; }
+.scenario-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:22px; }
+.scenario-list article { min-width:0; padding:17px; border:1px solid var(--line); background:#ffffff05; }
+.scenario-list article > small { color:var(--lime); }
+.scenario-list .scenario-prompt { margin:12px 0; color:var(--paper); font-size:14px; }
+.scenario-list article p:last-child { margin-bottom:0; font-size:12px; }
+.protocol-link { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-top:28px; padding:18px 20px; border:1px solid var(--line); background:#ffffff08; }
+.protocol-link small { color:var(--lime); font:9px "DM Mono",monospace; letter-spacing:1px; }
+.protocol-link p { margin:5px 0 0; font-size:12px; }
+.protocol-link a { flex-shrink:0; color:var(--lime); font-size:13px; border-bottom:1px solid var(--lime); padding-bottom:3px; }
+.protocol-references { background:var(--panel); }
+.reference-list { padding-left:22px; }
+.reference-list li { margin-bottom:18px; }
+.reference-list a { color:var(--lime); text-decoration:underline; text-underline-offset:3px; }
+.protocol-persian { background:#1b211f; }
+.protocol-persian .protocol-content p { font-family:"Vazirmatn",Tahoma,sans-serif; direction:rtl; text-align:right; line-height:2; }
+@media (max-width:760px) {
+  .protocol-hero { padding:62px 7% 32px; }
+  .protocol-hero h1 { font-size:clamp(46px,11.5vw,70px); letter-spacing:-2.5px; }
+  .protocol-subtitle { font-size:16px; }
+  .protocol-status-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 12px; margin-top:32px; }
+  .protocol-summary { padding:38px 7%; }
+  .protocol-callout h2 { font-size:26px; }
+  .protocol-facts { gap:12px; }
+  .protocol-facts b { font-size:30px; }
+  .protocol-section { display:block; padding:62px 7%; }
+  .protocol-section > .research-index { margin-bottom:28px; }
+  .protocol-content h2 { font-size:clamp(34px,8.8vw,50px); letter-spacing:-1px; }
+  .protocol-condition-grid { grid-template-columns:1fr; }
+  .scenario-list { grid-template-columns:1fr; }
+  .protocol-table th { min-width:125px; }
+  .protocol-link { align-items:flex-start; flex-direction:column; }
+}
+@media (max-width:420px) {
+  .protocol-hero h1 { font-size:clamp(42px,10.5vw,52px); }
+  .protocol-facts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .protocol-status-grid b { font-size:12px; }
+  .profile-card { padding:17px; }
+}
