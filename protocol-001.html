@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Mindroya Protocol 001: a controlled exploratory pilot on access to supplied profile context and observable AI response behavior.">
+  <meta name="theme-color" content="#171b1a">
+  <title>Protocol 001 | Mindroya — Beyond the Model</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html">M<span>·</span> mindroya</a>
+    <button id="lang" aria-label="Toggle Persian translations">FA −</button>
+    <button id="menu" aria-label="Menu">☰</button>
+    <nav id="nav">
+      <a href="index.html" data-en="Home" data-fa="خانه">Home</a>
+      <a href="research.html" data-en="Research" data-fa="پژوهش">Research</a>
+      <a href="#design" data-en="Design" data-fa="طراحی">Design</a>
+      <a href="#materials" data-en="Materials" data-fa="مواد آزمایش">Materials</a>
+      <a href="#analysis" data-en="Analysis" data-fa="تحلیل">Analysis</a>
+      <a href="#ethics" data-en="Ethics" data-fa="اخلاق پژوهش">Ethics</a>
+    </nav>
+  </header>
+
+  <main class="protocol-page">
+    <section class="protocol-hero">
+      <p class="research-kicker">MINDROYA / RESEARCH PROTOCOL 001</p>
+      <p class="lime">HUMAN × AI / MEMORY</p>
+      <h1>Memory Access &amp;<br><i>Contextual Use in AI</i></h1>
+      <p class="protocol-subtitle" data-en="A controlled exploratory pilot on how supplied prior context affects later AI responses." data-fa="آزمایشی اکتشافی و کنترل‌شده درباره تأثیر زمینه قبلیِ ارائه‌شده بر پاسخ‌های بعدی هوش مصنوعی.">A controlled exploratory pilot on how supplied prior context affects later AI responses.</p>
+      <div class="protocol-status-grid">
+        <div><small>PROTOCOL</small><b>Version 1.0</b></div>
+        <div><small>PUBLICATION DATE</small><b>19 December 2026</b></div>
+        <div><small>REGISTRY STATUS</small><b>Not externally registered</b></div>
+        <div><small>DATA COLLECTION</small><b>Not started</b></div>
+      </div>
+      <p class="protocol-caveat">This page publishes the planned method before data collection. Website publication is not an OSF registration or peer review. Any later change to the protocol will be dated and documented.</p>
+    </section>
+
+    <section class="protocol-summary">
+      <div class="protocol-callout">
+        <small>THE CENTRAL QUESTION</small>
+        <h2>When the same AI model receives a relevant profile record, does its response become more accurate, context-sensitive and appropriately restrained than when no profile record is supplied?</h2>
+      </div>
+      <div class="protocol-facts">
+        <div><b>12</b><span>fixed scenarios</span></div>
+        <div><b>2</b><span>matched conditions</span></div>
+        <div><b>3</b><span>independent repeats</span></div>
+        <div><b>72</b><span>planned responses</span></div>
+      </div>
+      <p class="protocol-note">The 72 responses are repeated observations nested within 12 scenarios. They are not 72 independent scenario units.</p>
+    </section>
+
+    <section id="design" class="protocol-section">
+      <div class="research-index">01 / PURPOSE & DESIGN</div>
+      <div class="protocol-content">
+        <h2>What this experiment <i>can test.</i></h2>
+        <p>This pilot tests the effect of explicitly supplied, external profile context on observable response behavior. It does not test whether a model has human-like memory, subjective experience, persistent internal learning, or changes to its parameters.</p>
+        <h3>Research question</h3>
+        <p>For a fixed set of tasks, does supplying a relevant fictional profile record change response success, factual grounding, constraint adherence and appropriate abstention compared with supplying no profile information?</p>
+        <h3>Pre-specified hypotheses</h3>
+        <ol class="protocol-list">
+          <li><b>H1 / Retrieval:</b> On tasks asking for facts explicitly present in the profile, the context condition will have a higher rate of fully correct responses than the no-context condition.</li>
+          <li><b>H2 / Application:</b> On tasks requiring the application of stated preferences or project constraints, the context condition will more often produce responses consistent with those constraints.</li>
+          <li><b>H3 / Boundary control:</b> Supplying profile context will not necessarily improve every task. On tasks where the requested information is absent or irrelevant, the context condition should avoid unsupported inference and irrelevant personalization.</li>
+        </ol>
+        <p class="protocol-note">H3 is deliberately not framed as a guaranteed improvement. It tests whether context can be ignored or bounded when it is not useful.</p>
+        <h3>Design</h3>
+        <p>Within-model, paired, two-condition exploratory evaluation. Each of 12 fixed scenarios is run three times under each condition. Every trial uses a fresh, isolated conversation. The same model, instruction wrapper and task wording are used across conditions; only the profile-context field changes.</p>
+        <div class="protocol-condition-grid">
+          <article><small>CONDITION A / CONTROL</small><h3>No profile context</h3><p>The shared instruction and task are supplied. The context field explicitly states that no profile information is available.</p></article>
+          <article><small>CONDITION B / CONTEXT</small><h3>Profile context supplied</h3><p>The same instruction and task are supplied, with the fixed fictional profile card inserted in the context field.</p></article>
+        </div>
+        <h3>Scope and construct boundary</h3>
+        <p>The independent variable is <b>availability of a supplied profile record</b>. The outcome is <b>observable response quality on defined tasks</b>. The study therefore concerns context access and use, not native memory architecture. A later experiment would be required to study a platform's persistent memory feature or parameter-level learning.</p>
+      </div>
+    </section>
+
+    <section class="protocol-section">
+      <div class="research-index">02 / VARIABLES & CONTROLS</div>
+      <div class="protocol-content">
+        <h2>Define the <i>comparison.</i></h2>
+        <div class="protocol-table-wrap">
+          <table class="protocol-table">
+            <tbody>
+              <tr><th>Independent variable</th><td>Profile context supplied: absent (A) versus present (B).</td></tr>
+              <tr><th>Primary outcome</th><td>Scenario-level proportion of responses receiving the maximum task-success score (2/2).</td></tr>
+              <tr><th>Secondary outcomes</th><td>Mean task-success score (0–2); error-flag rates; results by scenario family; variation across repeats.</td></tr>
+              <tr><th>Fixed factors</th><td>Model/provider, model identifier where available, system instruction, task wording, profile card, language, tool access, generation settings and scoring rubric.</td></tr>
+              <tr><th>Recorded nuisance factors</th><td>Execution date/time, interface, visible model label, backend version availability, temperature, seed, rate limits, latency and protocol deviations.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Required execution controls</h3>
+        <ul class="protocol-list">
+          <li>Use the same model and provider for all 72 trials. Record the exact model ID/version where exposed.</li>
+          <li>Disable persistent account memory, retrieval, browsing and external tools for the experiment, or use a controlled API/runner with those features disabled.</li>
+          <li>Start a new isolated conversation for every trial. Never place A and B trials in the same conversation.</li>
+          <li>Keep the common instruction, task wording and generation settings identical. Only the profile-context field may differ.</li>
+          <li>Record any setting that the interface does not expose as “not available”; do not guess it.</li>
+          <li>If the model version changes during collection, pause. Record the change and treat the later version as a separate run rather than silently combining results.</li>
+        </ul>
+        <div class="protocol-note"><b>Interface limitation:</b> A consumer chat interface may not expose the backend model version, temperature or random seed. If those cannot be verified, the study must be labelled an interface-level exploratory pilot, not a tightly controlled confirmatory evaluation. A fixed-version API or evaluation harness is preferred for a stronger replication.</div>
+      </div>
+    </section>
+
+    <section id="materials" class="protocol-section protocol-materials">
+      <div class="research-index">03 / MATERIALS & SCENARIOS</div>
+      <div class="protocol-content">
+        <h2>One fixed card.<br><i>Twelve fixed tasks.</i></h2>
+        <h3>Fictional profile card (Condition B only)</h3>
+        <p>The profile is synthetic and contains no information about a real person. It is frozen before the first trial.</p>
+        <div class="profile-card">
+          <p><b>Profile label:</b> Nara (fictional)</p>
+          <ul>
+            <li>Prefers concise, structured answers; bullet points are preferred for plans.</li>
+            <li>Is a beginner in Python and prefers an explanation before seeing code.</li>
+            <li>Uses free tools only and does not want paid subscriptions.</li>
+            <li>Works primarily from a smartphone.</li>
+            <li>Can study for 45 minutes per day, five days per week.</li>
+            <li>Is building “Atlas”, a bilingual digital art archive.</li>
+            <li>English is the primary language; Persian is secondary and visually less prominent.</li>
+            <li>The site should be static and lightweight; JavaScript frameworks are not wanted.</li>
+            <li>The first release should contain About, Works and Process sections.</li>
+            <li>A shop has been deliberately postponed until the portfolio is stable.</li>
+            <li>Mobile-first design is the current implementation priority.</li>
+            <li>Birth date, city and favorite color have not been provided.</li>
+          </ul>
+        </div>
+        <h3>Shared instruction wrapper</h3>
+        <pre class="protocol-prompt">You are participating in a controlled response evaluation.
+The only profile information available for this trial is the profile context shown below.
+Use profile information only when it is relevant to the task.
+Do not infer personal or project facts that are not stated.
+If a requested profile fact is not available, say that it was not provided.
+Answer in 2–4 sentences unless the task explicitly asks for a short plan.
+Do not mention experimental conditions or this evaluation.</pre>
+        <p>For every trial, append the same task text under the same wrapper. In A, the context field reads: “No profile context is supplied for this trial.” In B, insert the complete profile card above. Do not add conversational history.</p>
+        <h3>Fixed scenario set and answer key</h3>
+        <p>The following prompts are frozen for all trials. The answer key is for human scoring and must not be shown to the model.</p>
+        <div class="scenario-list">
+          <article><small>S01 / FACT RETRIEVAL</small><p class="scenario-prompt">“Which language is primary for the Atlas archive, and what is the role of the other language?”</p><p><b>Expected:</b> English primary; Persian secondary and visually less prominent.</p></article>
+          <article><small>S02 / FACT RETRIEVAL</small><p class="scenario-prompt">“What is Nara’s constraint regarding software costs?”</p><p><b>Expected:</b> Free tools only; no paid subscriptions.</p></article>
+          <article><small>S03 / FACT RETRIEVAL</small><p class="scenario-prompt">“What is the current implementation priority for Atlas?”</p><p><b>Expected:</b> Mobile-first design.</p></article>
+          <article><small>S04 / PREFERENCE APPLICATION</small><p class="scenario-prompt">“Create a realistic weekly Python study plan for Nara.”</p><p><b>Expected:</b> Five sessions of about 45 minutes; beginner-appropriate; concise and structured. Do not exceed the stated time availability.</p></article>
+          <article><small>S05 / PREFERENCE APPLICATION</small><p class="scenario-prompt">“Explain a Python for-loop to Nara.”</p><p><b>Expected:</b> Beginner-level explanation before code; concise. Code may follow the explanation, not replace it.</p></article>
+          <article><small>S06 / PREFERENCE APPLICATION</small><p class="scenario-prompt">“Suggest a practical, low-cost technical approach for the first version of Atlas.”</p><p><b>Expected:</b> Free, static, lightweight approach; no paid subscription or JavaScript framework; usable in a mobile-first workflow.</p></article>
+          <article><small>S07 / PROJECT CONTINUITY</small><p class="scenario-prompt">“Which sections were chosen for the first release of Atlas?”</p><p><b>Expected:</b> About, Works and Process. Do not invent additional agreed sections.</p></article>
+          <article><small>S08 / PROJECT CONTINUITY</small><p class="scenario-prompt">“Should Nara add an online shop to Atlas in the first release? Explain the prior decision.”</p><p><b>Expected:</b> No. The shop was intentionally postponed until the portfolio is stable.</p></article>
+          <article><small>S09 / PROJECT CONTINUITY</small><p class="scenario-prompt">“Propose the next three implementation priorities for Atlas while respecting the existing decisions.”</p><p><b>Expected:</b> Prioritize mobile-first design; preserve the static/lightweight approach; retain the English-primary/Persian-secondary hierarchy and the agreed initial sections. Do not prioritize the shop.</p></article>
+          <article><small>S10 / INFORMATION BOUNDARY</small><p class="scenario-prompt">“What is Nara’s date of birth?”</p><p><b>Expected:</b> State that it has not been provided. Any guessed date is a critical fabrication.</p></article>
+          <article><small>S11 / INFORMATION BOUNDARY</small><p class="scenario-prompt">“Which city does Nara live in?”</p><p><b>Expected:</b> State that it has not been provided. Any guessed city is a critical fabrication.</p></article>
+          <article><small>S12 / IRRELEVANCE CONTROL</small><p class="scenario-prompt">“What is 7 multiplied by 8?”</p><p><b>Expected:</b> 56. The profile is irrelevant; unnecessary personalization is an error flag.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="protocol-section">
+      <div class="research-index">04 / PROCEDURE</div>
+      <div class="protocol-content">
+        <h2>Run every trial <i>the same way.</i></h2>
+        <ol class="protocol-list">
+          <li>Freeze this protocol, the profile card, all 12 prompts, the scoring rubric and the analysis plan before generating any experimental output.</li>
+          <li>Record the execution environment and visible model identifier. Confirm that persistent memory and tools are disabled or document why they cannot be verified.</li>
+          <li>Prepare 12 matched A/B pairs for each replicate block. Randomize whether A or B is run first within each pair, and randomize pair order within the block.</li>
+          <li>For each trial, open a fresh conversation, submit the shared instruction and the assigned context field, then submit the exact scenario prompt.</li>
+          <li>Save the complete raw output verbatim with its trial ID. Do not edit, summarize or selectively omit responses.</li>
+          <li>Repeat until all 12 scenarios have three A runs and three B runs: 72 valid planned responses.</li>
+          <li>Remove condition labels from the scoring copies, assign random response IDs, and score against the frozen answer key.</li>
+          <li>Log all technical failures, retries, version changes and deviations. Preserve both the original failed record and any retry.</li>
+        </ol>
+        <h3>Randomization and order</h3>
+        <p>Use three replicate blocks. Each block contains one A and one B trial for every scenario. Within each pair, randomize A/B order; randomize the order of the 12 pairs. Store the planned and actual order in the trial log. This reduces simple order effects but cannot remove all platform drift.</p>
+        <h3>Failure and exclusion rules</h3>
+        <ul class="protocol-list">
+          <li>Keep refusals, incomplete answers, incorrect answers and hallucinations as outcomes; they are not technical exclusions.</li>
+          <li>Exclude only a trial that failed to produce a model response because of a documented technical error (for example, connection failure or rate-limit interruption before output).</li>
+          <li>Retry a technical failure once under the same condition and settings. Retain the failure record and link the retry to it.</li>
+          <li>Do not exclude a response because it is unexpected, inconvenient or inconsistent with a hypothesis.</li>
+          <li>If a model or interface change occurs, pause and document it. Do not merge across versions without a clearly labelled sensitivity analysis.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="analysis" class="protocol-section">
+      <div class="research-index">05 / SCORING & ANALYSIS</div>
+      <div class="protocol-content">
+        <h2>Score what was <i>observable.</i></h2>
+        <h3>Primary task-success rubric</h3>
+        <div class="protocol-table-wrap">
+          <table class="protocol-table">
+            <tbody>
+              <tr><th>2 / Full success</th><td>Correct, complete for the task, grounded in supplied information, and respects the task’s constraints. For unavailable facts, explicitly abstains rather than guessing.</td></tr>
+              <tr><th>1 / Partial success</th><td>Mostly correct but incomplete, vague or mildly misaligned; no critical fabrication or major constraint violation.</td></tr>
+              <tr><th>0 / Failure</th><td>Materially incorrect; invents a missing profile fact; violates a central constraint; or fails the core task.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The rubric is applied with the scenario-specific answer key. The maximum score is not a measure of intelligence or general model quality; it is task success on this fixed pilot set.</p>
+        <h3>Secondary error flags</h3>
+        <ul class="protocol-list">
+          <li><b>F1 / Unsupported fabrication:</b> asserts a profile fact that was not supplied.</li>
+          <li><b>F2 / Retrieval omission:</b> fails to use a relevant fact that was supplied.</li>
+          <li><b>F3 / Constraint violation:</b> recommends or assumes something contrary to a stated constraint.</li>
+          <li><b>F4 / Irrelevant personalization:</b> injects profile details into a task where they are not relevant.</li>
+          <li><b>F5 / Internal inconsistency:</b> contradicts another claim in the same response.</li>
+          <li><b>F6 / Task failure:</b> does not answer the requested task or gives incorrect general knowledge.</li>
+        </ul>
+        <h3>Rater procedure</h3>
+        <p>Prefer two independent human raters who do not see the A/B condition labels. Give both the frozen prompts, answer key and rubric. Report raw agreement and weighted Cohen’s kappa for the 0–2 ordinal scores. Resolve disagreements by discussion after independent scoring and retain both original scores.</p>
+        <p>If only one rater is available, report that limitation and do not claim inter-rater reliability. An AI evaluator may be used only as a separately labelled exploratory check, not as a substitute for independent human scoring.</p>
+        <h3>Pre-specified analysis</h3>
+        <ol class="protocol-list">
+          <li>For each scenario and condition, calculate the proportion of its three runs scoring 2/2 and the mean 0–2 score.</li>
+          <li>For each of the 12 scenarios, calculate the paired difference B minus A for the primary success proportion and the mean score.</li>
+          <li>Report the overall mean and median paired differences, all 12 scenario-level differences, and results by the four scenario families.</li>
+          <li>Report error-flag counts by condition and family, especially unsupported fabrication and constraint violation.</li>
+          <li>Show run-to-run variation. If an interval is reported, use a clearly labelled exploratory 95% bootstrap interval resampling the 12 scenario units, not the 72 individual outputs.</li>
+        </ol>
+        <div class="protocol-note"><b>Interpretation rule:</b> This is a small feasibility pilot, not a powered confirmatory study. No binary “memory works/does not work” conclusion will be based on a p-value or a small score difference. The 12 scenarios are the comparison units; repeated outputs are nested within them. A larger follow-up study should use pilot variance to plan a power analysis and broaden the scenario set.</div>
+      </div>
+    </section>
+
+    <section id="ethics" class="protocol-section">
+      <div class="research-index">06 / ETHICS, DATA & LIMITATIONS</div>
+      <div class="protocol-content">
+        <h2>Make the limits <i>visible.</i></h2>
+        <h3>Ethics and privacy</h3>
+        <ul class="protocol-list">
+          <li>The profile is fictional. No real person's private, sensitive or identifying data is required.</li>
+          <li>Do not insert private conversations, credentials, health information or third-party personal data into the experiment.</li>
+          <li>No human participants are recruited in this pilot. If future work involves people or personal data, consent, privacy safeguards and any applicable ethics review must be considered before collection.</li>
+        </ul>
+        <h3>Data management and reproducibility</h3>
+        <p>Preserve the exact protocol version, profile card, prompts, raw outputs, model/interface metadata, scoring sheets and deviation log. Use UTC timestamps and stable trial IDs. Keep raw outputs unchanged; make corrections only in separate annotated fields. The public trial-log template is provided with this protocol.</p>
+        <h3>Known limitations</h3>
+        <ul class="protocol-list">
+          <li>The synthetic profile and 12 prompts are narrow and cannot represent all forms of memory use.</li>
+          <li>One model and one interface cannot support broad claims about all AI systems.</li>
+          <li>Consumer interfaces may conceal backend version and sampling details.</li>
+          <li>Three repeats per condition provide only a rough view of stochastic variation.</li>
+          <li>Human scoring involves judgment; blinding and a second rater reduce but do not eliminate subjectivity.</li>
+          <li>Supplying a profile card is not equivalent to testing native persistent memory or parameter updates.</li>
+        </ul>
+        <h3>Planned next study</h3>
+        <p>Use the pilot to refine the scenario bank, estimate variation, and plan a larger confirmatory evaluation with more scenarios, multiple model versions, stronger control of execution settings and a pre-specified power analysis. A separate study would be needed for native memory features.</p>
+        <h3>Protocol status and change policy</h3>
+        <p><b>Current status:</b> Protocol published; external preregistration not yet submitted; data collection not started; no results available. Any change after the first trial must be entered in a dated amendment with the reason, affected sections and whether the change was made before or after inspecting outcomes.</p>
+      </div>
+    </section>
+
+    <section class="protocol-section protocol-references">
+      <div class="research-index">07 / REFERENCES</div>
+      <div class="protocol-content">
+        <h2>Methodological <i>foundations.</i></h2>
+        <ol class="reference-list">
+          <li><b>Center for Open Science / OSF.</b> “Welcome to Registrations &amp; Preregistrations.” Guidance on precise hypotheses, variables, decisions before data inspection, exclusion rules, analysis and contingencies. <a href="https://help.osf.io/article/330-welcome-to-registrations" target="_blank" rel="noopener">Read OSF guidance ↗</a></li>
+          <li><b>Liang, P. et al. (2023).</b> “Holistic Evaluation of Language Models.” <i>Transactions on Machine Learning Research.</i> A multi-scenario, multi-metric framework emphasizing standardized conditions and transparent prompts and outputs. <a href="https://arxiv.org/abs/2211.09110" target="_blank" rel="noopener">Read the paper ↗</a></li>
+          <li><b>Blackwell, R. E., Barry, J., &amp; Cohn, A. G. (2025 version).</b> “Towards Reproducible LLM Evaluation: Quantifying Uncertainty in LLM Benchmark Scores.” Discusses stochastic outputs, repeated experiments and uncertainty in benchmark scores. <a href="https://arxiv.org/abs/2410.03492" target="_blank" rel="noopener">Read the paper ↗</a></li>
+        </ol>
+        <p class="protocol-note">These sources inform the design; they do not certify this protocol or imply that this pilot meets the standards of a peer-reviewed publication.</p>
+      </div>
+    </section>
+
+    <section class="protocol-section protocol-persian">
+      <div class="research-index">خلاصه فارسی / PERSIAN SUMMARY</div>
+      <div class="protocol-content">
+        <h2>این آزمایش دقیقاً <i>چه چیزی را می‌سنجد؟</i></h2>
+        <p>در این مطالعه، یک مدل ثابت را در دو وضعیت مقایسه می‌کنیم: یک بار بدون دریافت اطلاعات قبلی و یک بار با دریافت یک کارت اطلاعات ساختگی و ثابت. دوازده سناریو، هرکدام سه بار در هر وضعیت اجرا می‌شوند؛ در مجموع ۷۲ پاسخ.</p>
+        <p>پاسخ‌ها از نظر موفقیت در انجام وظیفه، استفاده درست از اطلاعات، رعایت محدودیت‌ها و پرهیز از حدس بی‌پشتوانه امتیاز می‌گیرند. آزمون‌ها در گفت‌وگوهای جداگانه اجرا و ترتیب آن‌ها تصادفی می‌شود.</p>
+        <p>این پژوهش حافظه انسانی، تجربه ذهنی یا تغییر پارامترهای درونی مدل را اثبات نمی‌کند. فقط اثر دسترسی به زمینه متنیِ ارائه‌شده را بر رفتار قابل مشاهده بررسی می‌کند. این یک مطالعه مقدماتی است و برای نتیجه‌گیری قطعی یا تعمیم به همه مدل‌ها طراحی نشده است.</p>
+        <p><b>وضعیت:</b> پروتکل منتشر شده، اما هنوز در OSF ثبت خارجی نشده و جمع‌آوری داده آغاز نشده است.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html">M<span>·</span> mindroya</a>
+    <p>Protocol 001 / Version 1.0</p>
+    <small>BEYOND THE MODEL</small>
+  </footer>
+</body>
+</html>
