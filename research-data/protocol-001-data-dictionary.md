@@ -8,7 +8,7 @@
 
 The planned design contains 12 scenarios × 2 conditions × 3 replicate blocks = 72 planned trials. Each row represents one planned trial, not necessarily one technical attempt. Repeated observations are nested within scenario. The 12 scenarios, not the 72 outputs, are the primary comparison units.
 
-If a technical retry is required, retain the original failed attempt and append a separate attempt record in the collection log using the same planned `trial_id` with an attempt suffix (for example, `P001-B1-S01-A-ATTEMPT1` and `...-ATTEMPT2`). Link the retry to the planned trial. A retry replaces a failed attempt for that planned trial and is not an additional independent observation. If both attempts fail, mark the planned trial as technically missing and report it; do not silently substitute another trial.
+If a technical retry is required, retain the original failed attempt and append a separate attempt record to `research-data/protocol-001-attempt-log.csv` using the same planned `trial_id` and incremented `attempt_number`. Link the retry to the planned trial. A retry replaces a failed attempt for that planned trial and is not an additional independent observation. If both attempts fail, mark the planned trial as technically missing and report it; do not silently substitute another trial.
 
 ## Fields
 
@@ -46,3 +46,7 @@ If a technical retry is required, retain the original failed attempt and append 
 ## Reproducibility metadata
 
 Alongside the completed log, archive the exact protocol version, scoring guide version, profile card, prompt text, execution wrapper, randomization generator source, model/provider metadata, scoring copies, raw outputs and deviation log. Record any unavailable setting explicitly.
+
+## Attempt-log fields
+
+The companion attempt-log template contains one initial attempt row for each of the 72 planned trials. Use one row per actual attempt. Allowed `attempt_status` values are `success`, `technical_failure`, and `not_run`. Record the failure reason factually. For a retry, add another row with the same `trial_id`, `attempt_number=2`, and `retry_of_attempt=1`. Set `raw_output_saved` to `yes` or `no`. Do not mark a model refusal or poor answer as a technical failure; it is an observed outcome.
