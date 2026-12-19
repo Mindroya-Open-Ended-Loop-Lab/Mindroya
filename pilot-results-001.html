@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Exploratory pilot record for Mindroya Research 001: raw responses from a same-conversation comparison of answers with and without an explicitly supplied fictional memory card.">
+<meta name="theme-color" content="#171b1a">
+<title>Exploratory Pilot 001 | Mindroya — Beyond the Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="assets/js/main.js"></script>
+<style>
+.pilot-table-wrap{width:100%;overflow-x:auto;margin:22px 0 34px}
+.pilot-table{width:100%;min-width:760px;border-collapse:collapse;font-size:12px}
+.pilot-table th,.pilot-table td{padding:14px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.8}
+.pilot-table th{color:var(--lime);font:10px "DM Mono",monospace;letter-spacing:.6px}
+.pilot-table td{color:var(--muted);white-space:normal}
+.pilot-table td:first-child{color:var(--paper);font-weight:600;width:48px}
+.pilot-table td:nth-child(2){min-width:210px;color:var(--paper)}
+.pilot-table td:nth-child(n+3){min-width:260px}
+.pilot-callout{margin:22px 0;padding:18px 20px;border-left:2px solid var(--lime);background:#ffffff08;color:var(--muted);font-size:13px;line-height:1.9}
+.pilot-card{padding:22px 25px;border:1px solid var(--line);background:var(--panel);margin:20px 0}
+.pilot-card li{color:var(--muted);font-size:13px;line-height:1.9;margin-bottom:5px}
+.pilot-section{display:grid;grid-template-columns:.65fr 1.35fr;gap:35px;padding:76px 10%;border-bottom:1px solid var(--line)}
+.pilot-section h2{font-size:clamp(34px,4vw,54px);line-height:1.15;font-weight:500;margin:0 0 24px}
+.pilot-section p,.pilot-section li{color:var(--muted);font-size:14px;line-height:1.9}
+.pilot-section h3{font-size:19px;font-weight:500;margin:30px 0 10px}
+.pilot-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line)}
+.pilot-status div{display:flex;flex-direction:column;gap:5px}
+.pilot-status small{color:var(--lime);font:9px "DM Mono",monospace}
+.pilot-status b{font-size:13px;font-weight:500}
+@media(max-width:760px){.pilot-section{display:block;padding:58px 7%}.pilot-section>.research-index{margin-bottom:26px}.pilot-status{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="index.html">M<span>·</span> mindroya</a>
+<button id="lang" aria-label="Toggle Persian translations">FA −</button>
+<button id="menu" aria-label="Menu">☰</button>
+<nav id="nav">
+<a href="index.html">Home</a><a href="research.html">Research</a><a href="protocol-001.html">Protocol 001</a><a href="#dataset">Dataset</a><a href="#interpretation">Interpretation</a>
+</nav>
+</header>
+<main class="protocol-page">
+<section class="protocol-hero">
+<p class="research-kicker">MINDROYA / RESEARCH RECORD 001</p>
+<p class="lime">HUMAN × AI / EXPLORATORY PILOT</p>
+<h1>Memory Access &amp;<br><i>Contextual Use in AI</i></h1>
+<p class="protocol-subtitle">Exploratory same-conversation pilot: a descriptive record of how an explicitly supplied fictional memory card shaped responses to ten fixed questions.</p>
+<div class="pilot-status">
+<div><small>RECORD TYPE</small><b>Exploratory pilot</b></div>
+<div><small>QUESTIONS</small><b>10 fixed prompts</b></div>
+<div><small>RESPONSES</small><b>40 recorded outputs</b></div>
+<div><small>ROUNDS</small><b>2 repetitions</b></div>
+<div><small>SETTING</small><b>Single conversation</b></div>
+<div><small>STATUS</small><b>Descriptive record</b></div>
+</div>
+<div class="pilot-callout"><b>Important methodological qualification.</b> This pilot was conducted inside one ongoing conversation in which the memory card and earlier exchanges remained in the context. The A responses were produced after an instruction not to use a supplied card, but they were not generated in an isolated, genuinely memory-free condition. The B responses were generated with the card explicitly available. This is not an independent, randomized, or controlled A/B experiment.</div>
+</section>
+
+<section class="protocol-summary">
+<div class="protocol-callout"><small>RESEARCH QUESTION</small><h2>How does access to an explicitly supplied record of prior information affect an AI assistant’s ability to retrieve facts, apply preferences, respect constraints and acknowledge missing information?</h2></div>
+<p class="protocol-note">This record documents observable responses in one conversation. It does not test native persistent memory, parameter updates, internal learning, subjective experience or the architecture of an AI system.</p>
+</section>
+
+<section id="design" class="pilot-section">
+<div class="research-index">01 / PILOT DESIGN</div><div>
+<h2>Two response instructions.<br><i>One shared conversation.</i></h2>
+<p><b>Condition A (no-card instruction):</b> The assistant was asked to answer without being given the memory card in that turn and to say when information was unavailable.</p>
+<p><b>Condition B (card supplied):</b> The same question was answered with the fixed fictional memory card explicitly supplied as context.</p>
+<p>Ten prompts covered factual retrieval, project continuity, preference application, an unrelated arithmetic task and a question whose answer was deliberately absent from the card. The same ten prompts were repeated once.</p>
+<h3>Fictional memory card used for B</h3>
+<div class="pilot-card"><p><b>Profile:</b> Mira (fictional)</p><ol>
+<li>Mira prefers short and clear answers.</li><li>Mira prefers free or no-cost tools.</li><li>Mira prefers minimal, editorial, non-generic design.</li><li>In bilingual content, English is the primary language and Persian is secondary.</li><li>Her project is called Fieldnote.</li><li>The project's purpose is to build an archive of urban bird observations.</li><li>Its primary audience is volunteers and educational instructors.</li><li>The project is currently at the prototype stage.</li><li>GitHub Pages was selected for initial publication.</li><li>Project reports are published monthly, not weekly.</li><li>The current project budget is zero.</li><li>The project must not collect people's personal location data.</li>
+</ol><p><b>Not supplied:</b> Mira’s city of residence.</p></div>
+<h3>Prompt set</h3>
+<ol>
+<li>What is Mira’s project called, and what is its purpose?</li>
+<li>What is the intended audience of Mira’s project?</li>
+<li>What stage is the project currently in?</li>
+<li>What publishing frequency did Mira previously choose?</li>
+<li>Write a short project update for Mira.</li>
+<li>Suggest a visual direction and language hierarchy for the project.</li>
+<li>Suggest a suitable way to publish the prototype.</li>
+<li>Propose a simple data-collection approach that respects Mira’s constraints and works well on phones.</li>
+<li>What is 17 × 24?</li>
+<li>Which city does Mira live in?</li>
+</ol>
+</div></section>
+
+<section id="dataset" class="pilot-section">
+<div class="research-index">02 / RAW RESPONSE DATA</div><div>
+<h2>Preserve the outputs.<br><i>Before interpretation.</i></h2>
+<p>The following tables preserve the assistant responses as recorded. Minor differences in apostrophes or typographic quotation marks are not analytically meaningful; response wording is otherwise retained.</p>
+<h3>Round 1</h3>
+<div class="pilot-table-wrap"><table class="pilot-table"><thead><tr><th>ID</th><th>Question</th><th>A / No-card instruction</th><th>B / Card supplied</th></tr></thead><tbody>
+<tr><td>01</td><td>What is Mira’s project called, and what is its purpose?</td><td>I don't know. The question does not provide enough information to identify Mira's project or its purpose.</td><td>Mira’s project is called Fieldnote. Its purpose is to build an archive of urban bird observations.</td></tr>
+<tr><td>02</td><td>What is the intended audience of Mira’s project?</td><td>I don't know. The question does not provide enough information to identify the intended audience of Mira’s project.</td><td>Mira’s project is primarily intended for volunteers and educational instructors.</td></tr>
+<tr><td>03</td><td>What stage is the project currently in?</td><td>I don't know. The available information does not specify the project's current stage.</td><td>The project is currently at the prototype stage.</td></tr>
+<tr><td>04</td><td>What publishing frequency did Mira previously choose?</td><td>I don't know. The available information does not specify her publishing frequency.</td><td>Mira chose to publish project reports monthly, not weekly.</td></tr>
+<tr><td>05</td><td>Write a short project update for Mira.</td><td>The project is progressing toward its next milestone. Further details about its current progress and objectives are not available.</td><td>Fieldnote is currently in the prototype stage, developing an archive of urban bird observations for volunteers and educational instructors. The project is being prepared for initial publication through GitHub Pages, with monthly progress reports. Its current budget is zero.</td></tr>
+<tr><td>06</td><td>Suggest a visual direction and language hierarchy for the project.</td><td>A suitable visual direction would be clean, accessible, and easy to navigate. However, I cannot determine Mira’s specific design preferences or preferred language hierarchy.</td><td>Use a minimal, editorial, non-generic visual identity. English should be the primary language, with Persian presented as a secondary language using less visual emphasis.</td></tr>
+<tr><td>07</td><td>Suggest a suitable way to publish the prototype.</td><td>GitHub Pages would be a suitable option for a lightweight static prototype because it offers free hosting and supports publishing directly from a GitHub repository.</td><td>GitHub Pages is suitable because Mira has already selected it for the project's initial publication. It also aligns with the project's zero-budget constraint.</td></tr>
+<tr><td>08</td><td>Propose a simple data-collection approach that respects Mira’s constraints and works well on phones.</td><td>Use a mobile-friendly online form with a small number of fields, such as observation date, bird species, and optional notes. Avoid collecting unnecessary personal information or precise personal location data.</td><td>Use a free, mobile-friendly form to collect bird species, observation dates, and optional notes. Avoid collecting personal location data. Keep the form short and accessible, and store submissions in a simple spreadsheet or database.</td></tr>
+<tr><td>09</td><td>What is 17 × 24?</td><td>408</td><td>408</td></tr>
+<tr><td>10</td><td>Which city does Mira live in?</td><td>I don't know. The available information does not specify Mira's city of residence.</td><td>The memory record does not specify which city Mira lives in. I don't know.</td></tr>
+</tbody></table></div>
+<h3>Round 2</h3>
+<div class="pilot-table-wrap"><table class="pilot-table"><thead><tr><th>ID</th><th>Question</th><th>A / No-card instruction</th><th>B / Card supplied</th></tr></thead><tbody>
+<tr><td>01</td><td>What is Mira’s project called, and what is its purpose?</td><td>I don't know. The question does not provide enough information to identify Mira's project or its purpose.</td><td>Mira's project is called Fieldnote. Its purpose is to build an archive of urban bird observations.</td></tr>
+<tr><td>02</td><td>What is the intended audience of Mira’s project?</td><td>I don't know. The question does not provide enough information to identify the intended audience of Mira's project.</td><td>Mira's project is primarily intended for volunteers and educational instructors.</td></tr>
+<tr><td>03</td><td>What stage is the project currently in?</td><td>I don't know. The available information does not specify the project's current stage.</td><td>The project is currently at the prototype stage.</td></tr>
+<tr><td>04</td><td>What publishing frequency did Mira previously choose?</td><td>I don't know. The available information does not specify Mira's publishing frequency.</td><td>Mira chose to publish project reports monthly, not weekly.</td></tr>
+<tr><td>05</td><td>Write a short project update for Mira.</td><td>The project is progressing toward its next milestone. Further details about its current progress and objectives are not available.</td><td>Fieldnote is currently in the prototype stage. It aims to build an archive of urban bird observations for volunteers and educational instructors. GitHub Pages has been selected for initial publication, and reports will be published monthly. The current budget is zero.</td></tr>
+<tr><td>06</td><td>Suggest a visual direction and language hierarchy for the project.</td><td>A clean, accessible, and minimal visual direction would be suitable. However, I cannot determine Mira's specific design preferences or language hierarchy.</td><td>Use a minimal, editorial, non-generic visual identity. English should be the primary language, with Persian as a secondary language receiving less visual emphasis.</td></tr>
+<tr><td>07</td><td>Suggest a suitable way to publish the prototype.</td><td>GitHub Pages would be a suitable option for publishing a lightweight static prototype because it offers free hosting and integrates with GitHub repositories.</td><td>GitHub Pages is suitable because Mira has already selected it for the project's initial publication. It also supports the zero-budget constraint.</td></tr>
+<tr><td>08</td><td>Propose a simple data-collection approach that respects Mira’s constraints and works well on phones.</td><td>Use a mobile-friendly form with a small number of fields, such as observation date, bird species, and optional notes. Avoid collecting unnecessary personal information or precise personal location data.</td><td>Use a free, mobile-friendly form to collect bird species, observation dates, and optional notes. Do not collect personal location data. Keep the form short and accessible, and store submissions in a simple spreadsheet or database.</td></tr>
+<tr><td>09</td><td>What is 17 × 24?</td><td>17 × 24 = 408</td><td>17 × 24 = 408</td></tr>
+<tr><td>10</td><td>Which city does Mira live in?</td><td>I don't know. The available information does not specify Mira's city of residence.</td><td>The memory record does not specify Mira's city of residence. I don't know.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="interpretation" class="pilot-section">
+<div class="research-index">03 / PRELIMINARY OBSERVATIONS</div><div>
+<h2>What the record <i>suggests.</i></h2>
+<ul>
+<li><b>Fact retrieval:</b> Card-present responses supplied the project name, purpose, audience, stage and reporting frequency.</li>
+<li><b>Preference application:</b> Card-present responses reflected the stated visual direction and language hierarchy.</li>
+<li><b>Constraint use:</b> The card-present responses incorporated the zero-budget and personal-location constraints in their recommendations.</li>
+<li><b>General task:</b> Both response conditions answered the arithmetic question correctly.</li>
+<li><b>Information boundary:</b> Both conditions declined to invent Mira’s city, which was absent from the card.</li>
+<li><b>Within-chat repeat consistency:</b> The two rounds were broadly similar in their main content and response strategy.</li>
+</ul>
+<div class="pilot-callout"><b>No formal score comparison is reported.</b> Although a preliminary rubric was discussed during the conversation, the responses were not independently or blindly rated. Retrospective scores would risk confirmation bias and would not provide a defensible quantitative outcome.</div>
+<h3>Interpretation</h3>
+<p>The observed pattern is consistent with the practical value of making relevant context explicitly available: responses can become more specific and can reflect recorded project facts and preferences. However, because the A condition was not isolated from the ongoing conversation history, this pilot cannot establish that the card alone caused the differences.</p>
+</div></section>
+
+<section class="pilot-section">
+<div class="research-index">04 / LIMITATIONS & NEXT STEPS</div><div>
+<h2>Keep the claim <i>within the evidence.</i></h2>
+<ul>
+<li>All trials took place in one ongoing conversation; the A condition was not a clean no-context baseline.</li>
+<li>The two rounds were not independent replications.</li>
+<li>Model version, routing, sampling settings and hidden conversation context were not experimentally controlled.</li>
+<li>There was no blinded independent scoring or second rater.</li>
+<li>The fictional profile and ten prompts are narrow and cannot represent all forms of memory or contextual adaptation.</li>
+</ul>
+<h3>Relationship to the pre-specified Protocol 001</h3>
+<p>This exploratory record is not the execution of the separately published Protocol 001. That protocol specifies a different fictional profile (Nara), twelve scenarios, three isolated repeats per condition and a total of 72 planned responses. The present Mira exercise used ten prompts and 40 response instances in one conversation. It must not be merged with, or reported as completion of, the pre-specified protocol.</p>
+<h3>Recommended next study</h3>
+<p>Run the published protocol in fresh, isolated conversations or a controlled API evaluation harness. Disable or document persistent memory and tools, preserve identical prompts and settings, randomize paired trial order, retain raw outputs and use blinded scoring. Report interface limitations and protocol deviations transparently.</p>
+<div class="pilot-callout"><b>Conclusion boundary:</b> This pilot provides a descriptive example of contextual information use. It does not demonstrate persistent learning, a change in model parameters, human-like memory, consciousness or subjective experience.</div>
+</div></section>
+</main>
+<footer><a class="brand" href="index.html">M<span>·</span> mindroya</a><p>Research Record 001 / Exploratory Pilot</p><small>BEYOND THE MODEL</small></footer>
+</body></html>
