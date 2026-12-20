@@ -899,3 +899,18 @@
   .protocol-status-grid b { font-size:12px; }
   .profile-card { padding:17px; }
 }
+
+
+/* About: English first, Persian as a quieter companion version */
+.about-copy { max-width: 850px; }
+.about-heading { margin-top: 0; }
+.about-en { color: var(--paper); }
+.about-en p { max-width: 760px; margin: 0 0 22px; line-height: 1.9; }
+.about-fa-block { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); color: var(--muted); opacity: .82; font-family: "Vazirmatn", Tahoma, sans-serif; }
+.about-fa-block h3 { margin: 0 0 18px; color: var(--paper); font-size: 19px; font-weight: 500; }
+.about-fa-block p { max-width: 760px; margin: 0 0 18px; line-height: 2.05; font-size: .9em; }
+@media (max-width: 760px) {
+  .about-en p { font-size: 15px; line-height: 1.85; }
+  .about-fa-block { margin-top: 32px; padding-top: 24px; }
+  .about-fa-block p { font-size: 14px; line-height: 2.05; }
+}
