@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or refer to Mindroya, please cite the project."
+title: "Mindroya: An Independent Research Space for AI Memory, Learning, Cognition, and Human–AI Interaction"
+authors:
+  - family-names: Azardaghi
+    given-names: Hediyeh
+type: other
+date-released: 2026-12-20
+url: "https://mindroya-open-ended-loop-lab.github.io/Mindroya/"
+repository-code: "https://github.com/Mindroya-Open-Ended-Loop-Lab/Mindroya"
+keywords:
+  - artificial intelligence
+  - memory
+  - learning
+  - cognition
+  - human-AI interaction
+  - behavioral adaptation
+  - research methods
+  - art and perception
+abstract: >-
+  Mindroya is an independent, bilingual research initiative exploring
+  artificial intelligence, memory, learning, cognition, and human–AI
+  interaction through observation, art, and philosophy. It emphasizes
+  transparent methods, observable evidence, explicit limitations, and
+  careful separation of findings from interpretation.
